@@ -1,7 +1,7 @@
 import { Link, useLocation } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import {
-  FiImage,
+  FiImage, FiBookOpen,
   FiInfo,
   FiShield,
   FiGrid,
@@ -25,6 +25,9 @@ function Navbar() {
       icon: FiGrid,
     },
     {
+      label: 'Guides', path: '/guides', icon: FiBookOpen,
+    },
+    {
       label: 'About',
       path: '/about',
       icon: FiInfo,
@@ -38,7 +41,7 @@ function Navbar() {
 
   return (
     <nav className="border-b border-[#F9D2BA] bg-[#F7EAE0]">
-      <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-5 sm:px-6">
+      <div className="mx-auto flex max-w-6xl items-center justify-between px-3 py-5 sm:px-6">
         {/* Logo */}
         <motion.div
           initial={{ opacity: 0, x: -15 }}
@@ -63,14 +66,14 @@ function Navbar() {
 
         {/* Navigation */}
         <motion.div
-          initial={{ opacity: 0, x: 15 }}
+          initial={{ opacity: 0, x: 8 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{
             duration: 0.5,
             delay: 0.1,
             ease: 'easeOut',
           }}
-          className="flex items-center gap-2 sm:gap-3"
+          className="flex items-center gap-0 sm:gap-3"
         >
           {navItems.map((item) => {
             const Icon = item.icon
@@ -78,9 +81,9 @@ function Navbar() {
 
             return (
               <Link
-                key={item.path}
+                key={item.path} aria-label={item.label} title={item.label}
                 to={item.path}
-                className={`group flex items-center gap-2 rounded-lg px-3 py-2 text-sm font-medium transition-all duration-200 ${
+                className={`group flex items-center gap-2 rounded-lg px-2 sm:px-3 py-2 text-sm font-medium transition-all duration-200 ${
                   active
                     ? 'bg-white text-[#1D4533] shadow-sm'
                     : 'text-gray-700 hover:bg-white/60 hover:text-[#1D4533]'

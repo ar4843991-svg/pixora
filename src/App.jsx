@@ -1,3 +1,4 @@
+import { Contact, Terms, Guides, GuideArticle, ToolTip } from './pages/Resources'
 import AnalyticsChoice from './components/AnalyticsChoice'
 import { lazy, useEffect } from 'react'
 import { Routes, Route, useLocation, useNavigationType } from 'react-router-dom'
@@ -68,6 +69,11 @@ function App() {
               <Route path="/about" element={<About />} />
               <Route path="/privacy" element={<Privacy />} />
 
+              <Route path="/contact" element={<Contact />} />
+              <Route path="/terms" element={<Terms />} />
+              <Route path="/guides" element={<Guides />} />
+              <Route path="/guides/:slug" element={<GuideArticle />} />
+
               {/* Image Tools */}
               <Route
                 path="/tools/image-compressor"
@@ -113,6 +119,7 @@ function App() {
               {/* 404 - Keep Last */}
               <Route path="*" element={<NotFound />} />
             </Routes>
+            <ToolTip path={pathname}/>
         </main>
 
         <Footer />

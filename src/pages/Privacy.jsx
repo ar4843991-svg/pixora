@@ -133,6 +133,12 @@ function Privacy() {
               </p>
             </section>
 
+            <section className="mt-10">
+              <h2 className="text-2xl font-bold text-[#1D4533]">Advertising and your choices</h2>
+              <p className="mt-4 leading-7 text-gray-600">If advertising is enabled, Google and other advertising partners may use cookies to serve, measure and personalize ads based on previous visits to Pixora and other websites. These partners may receive information such as your IP address, device identifiers and the page you visit. See <a className="underline" href="https://policies.google.com/technologies/partner-sites">how Google uses information from partner sites</a>.</p>
+              <p className="mt-4 leading-7 text-gray-600">Manage personalized Google ads in <a className="underline" href="https://myadcenter.google.com/">My Ad Center</a> and opt out with participating providers at <a className="underline" href="https://www.aboutads.info/choices/">AdChoices</a>. Pixora’s Analytics settings control analytics only. Advertising choices, where available, are separate.</p>
+              <p className="mt-4 leading-7 text-gray-600">Hosting and font providers, including Netlify and Google Fonts, receive network requests when you open a page. Our <Link className="underline" to="/contact">contact page</Link> links to GitHub. Reports posted there are public and subject to <a className="underline" href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy policy</a>.</p>
+            </section>
             {/* Third Party Services */}
             <section className="mt-10">
               <h2 className="text-2xl font-bold text-[#1D4533]">

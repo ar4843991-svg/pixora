@@ -444,7 +444,7 @@ function ImageCompressor() {
                     </h2>
 
                     <p className="mt-1 text-sm text-gray-500">
-                      Adjust the quality and compress your image.
+                      Review your image before compressing.
                     </p>
                   </div>
 
@@ -492,6 +492,9 @@ function ImageCompressor() {
                 </div>
 
                 {/* Quality */}
+                {getOutputType() === 'image/png' ? (
+                  <p className="mt-6 rounded-xl bg-[#F7EAE0] p-4 text-sm">PNG uses lossless encoding. There is no quality slider and the result may be larger. For a smaller file, try reducing the dimensions or converting to WebP.</p>
+                ) : (
                 <div className="mt-6 rounded-xl bg-[#F7EAE0] px-4 py-4">
                   <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
                     <div>
@@ -528,6 +531,7 @@ function ImageCompressor() {
                   </div>
                 </div>
 
+                ) }
                 {/* Button */}
                 <motion.button
                   type="button"
@@ -711,7 +715,7 @@ function ImageCompressor() {
             </p>
 
             <p className="mt-4 leading-7 text-gray-600">
-              Upload an image, adjust the compression quality and let
+              Upload an image, adjust quality for JPG or WebP and let
               Pixora process it directly in your browser. The tool shows
               the original and compressed file sizes so you can see how
               much the file size changed before downloading the result.
@@ -733,7 +737,7 @@ function ImageCompressor() {
                 <span className="font-semibold text-[#1D4533]">
                   2.
                 </span>{' '}
-                Choose your preferred compression quality.
+                Choose a quality for JPG or WebP. PNG uses lossless encoding.
               </li>
 
               <li>
@@ -840,7 +844,7 @@ function ImageCompressor() {
                   <p className="mt-3 text-sm leading-6 text-gray-600">
                     Compression can reduce some image detail depending
                     on the selected quality level. You can adjust the
-                    quality setting before processing the image.
+                    quality for JPG and WebP. PNG has no quality slider.
                   </p>
                 </details>
 

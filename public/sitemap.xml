@@ -55,4 +55,12 @@
     <loc>https://pixora-inzb.vercel.app/tools/pdf-merger</loc>
   </url>
 
+  <url><loc>https://pixora-inzb.vercel.app/contact</loc></url>
+  <url><loc>https://pixora-inzb.vercel.app/terms</loc></url>
+  <url><loc>https://pixora-inzb.vercel.app/guides</loc></url>
+  <url><loc>https://pixora-inzb.vercel.app/guides/smaller-photo</loc></url>
+  <url><loc>https://pixora-inzb.vercel.app/guides/resize-without-stretching</loc></url>
+  <url><loc>https://pixora-inzb.vercel.app/guides/jpg-png-webp</loc></url>
+  <url><loc>https://pixora-inzb.vercel.app/guides/assemble-pdf</loc></url>
+  <url><loc>https://pixora-inzb.vercel.app/guides/pdf-page-images</loc></url>
 </urlset>

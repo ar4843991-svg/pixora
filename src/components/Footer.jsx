@@ -207,6 +207,9 @@ function Footer() {
                 <FiShield size={16} />
                 <span>Privacy Policy</span>
               </Link>
+              {['Guides','Contact','Terms'].map(label=>
+                <Link key={label} className="block px-2 py-2 text-sm text-[#F9D2BA] hover:underline" to={'/'+label.toLowerCase()}>{label}</Link>
+              )}
             </div>
 
             <div className="mt-6 rounded-xl border border-[#F9D2BA]/20 bg-black/10 p-4">
