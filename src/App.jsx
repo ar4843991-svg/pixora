@@ -1,3 +1,4 @@
+import AnalyticsChoice from './components/AnalyticsChoice'
 import { lazy, useEffect } from 'react'
 import { Routes, Route, useLocation, useNavigationType } from 'react-router-dom'
 
@@ -115,6 +116,7 @@ function App() {
         </main>
 
         <Footer />
+        <AnalyticsChoice />
       </div>
   )
 }
