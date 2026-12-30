@@ -1,6 +1,6 @@
-import { lazy, Suspense } from 'react'
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
-import { motion } from 'framer-motion'
+import { lazy, useEffect } from 'react'
+import { Routes, Route, useLocation, useNavigationType } from 'react-router-dom'
+
 
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
@@ -41,35 +41,25 @@ const PdfToPng = lazy(
 )
 
 const PdfMerger = lazy(
-  () => import('./tools/pdf/PdfMerger')
+  () => import('./tools/pdf/MergeDocuments')
 )
 
-function ToolLoading() {
-  return (
-    <div className="flex min-h-[60vh] items-center justify-center px-4">
-      <motion.div
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        className="flex flex-col items-center gap-3"
-      >
-        <div className="h-8 w-8 animate-spin rounded-full border-2 border-[#1D4533]/20 border-t-[#1D4533]" />
-
-        <p className="text-sm font-medium text-[#5E3122]">
-          Loading tool...
-        </p>
-      </motion.div>
-    </div>
-  )
-}
-
 function App() {
+  const { pathname, hash } = useLocation()
+  const navigation = useNavigationType()
+  useEffect(() => {
+    if (navigation === 'PUSH' && !hash) {
+      window.scrollTo(0, 0)
+      document.getElementById('main-content')?.focus({ preventScroll: true })
+    }
+  }, [pathname, hash, navigation])
+
   return (
-    <BrowserRouter>
       <div className="min-h-screen bg-[#F7EAE0]">
+        <a className="sr-only focus:not-sr-only focus:block focus:p-3" href="#main-content">Skip to content</a>
         <Navbar />
 
-        <main>
-          <Suspense fallback={<ToolLoading />}>
+        <main id="main-content" tabIndex={-1}>
             <Routes>
               {/* Main Pages */}
               <Route path="/" element={<Home />} />
@@ -122,12 +112,10 @@ function App() {
               {/* 404 - Keep Last */}
               <Route path="*" element={<NotFound />} />
             </Routes>
-          </Suspense>
         </main>
 
         <Footer />
       </div>
-    </BrowserRouter>
   )
 }
 

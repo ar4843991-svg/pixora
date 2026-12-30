@@ -212,7 +212,7 @@ function JpgToPng() {
   return (
     <>
       <ToolPageSEO
-        title="JPG to PNG Converter"
+        title="Free JPG to PNG Converter Online"
         description="Convert JPG and JPEG images to PNG online for free with Pixora. Convert images directly in your browser while keeping the original dimensions."
       />
 

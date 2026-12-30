@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import * as pdfjsLib from 'pdfjs-dist'
+import { openPdf } from '../../utils/openPdf'
 import JSZip from 'jszip'
 import { motion } from 'framer-motion'
 import {
@@ -16,9 +16,6 @@ import {
 } from 'react-icons/fi'
 
 import ToolPageSEO from '../../components/ToolPageSEO'
-
-pdfjsLib.GlobalWorkerOptions.workerSrc =
-  `https://cdnjs.cloudflare.com/ajax/libs/pdf.js/${pdfjsLib.version}/pdf.worker.min.mjs`
 
 function PdfToJpg() {
   const [file, setFile] = useState(null)
@@ -125,6 +122,7 @@ function PdfToJpg() {
         imageUrl,
       })
 
+      page.cleanup()
       canvas.width = 0
       canvas.height = 0
     }
@@ -147,18 +145,14 @@ function PdfToJpg() {
 
       const arrayBuffer = await file.arrayBuffer()
 
-      const loadedPdf = await pdfjsLib
-        .getDocument({
-          data: arrayBuffer,
-        })
-        .promise
-
-      setPageCount(loadedPdf.numPages)
-
-      const renderedImages =
-        await convertAllPages(loadedPdf)
-
-      setImages(renderedImages)
+      const task = await openPdf(arrayBuffer)
+      try {
+        const loadedPdf = await task.promise
+        setPageCount(loadedPdf.numPages)
+        setImages(await convertAllPages(loadedPdf))
+      } finally {
+        await task.destroy()
+      }
     } catch (err) {
       console.error('Error converting PDF:', err)
 

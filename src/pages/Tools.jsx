@@ -80,7 +80,7 @@ function Tools() {
   return (
     <>
       <SEO
-        title="Free Online Image & PDF Tools | Pixora"
+        title="All Image & PDF Tools – Browse by Task | Pixora"
         description="Use Pixora's free online image and PDF tools to compress, resize and convert images, convert PDFs and merge PDF files quickly in your browser."
       />
 

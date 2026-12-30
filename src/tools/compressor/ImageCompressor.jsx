@@ -286,7 +286,7 @@ function ImageCompressor() {
   return (
     <>
       <ToolPageSEO
-        title="Image Compressor"
+        title="Free Image Compressor for JPG, PNG & WebP"
         description="Compress JPG, PNG and WebP images online for free with Pixora. Reduce image file size directly in your browser while keeping useful image quality."
       />
 

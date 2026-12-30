@@ -1,13 +1,14 @@
-import { Helmet } from 'react-helmet-async'
+import { useLocation } from 'react-router-dom'
 
-function SEO({ title, description }) {
-  const canonicalUrl =
-    window.location.origin + window.location.pathname
-
-  const structuredData = {
+function SEO({ title, description, noindex = false }) {
+  const path = useLocation().pathname.replace(/\/+$/, '').toLowerCase() || '/'
+  const canonicalUrl = 'https://pixora-inzb.vercel.app' + path
+  if (noindex) return <><title>{title}</title><meta name="robots" content="noindex" /></>
+  const app = path.startsWith('/tools/')
+  const structuredData = app ? {
     '@context': 'https://schema.org',
     '@type': 'WebApplication',
-    name: 'Pixora',
+    name: title.split(' | ')[0],
     url: canonicalUrl,
     description,
     applicationCategory: 'UtilitiesApplication',
@@ -18,12 +19,12 @@ function SEO({ title, description }) {
       price: '0',
       priceCurrency: 'USD',
     },
-  }
+  } : { '@context': 'https://schema.org', '@type': path === '/tools' ? 'CollectionPage' : 'WebPage', name: title, url: canonicalUrl, description }
 
   return (
-    <Helmet>
+    <>
       {/* Basic SEO */}
-      <html lang="en" />
+      
 
       <title>{title}</title>
 
@@ -99,7 +100,7 @@ function SEO({ title, description }) {
       <script type="application/ld+json">
         {JSON.stringify(structuredData)}
       </script>
-    </Helmet>
+    </>
   )
 }
 
