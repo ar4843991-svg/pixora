@@ -109,9 +109,11 @@ function Privacy() {
               </p>
 
               <p className="mt-4 leading-7 text-gray-600">
-                If analytics, advertising or other third-party
-                services are introduced, the privacy policy may be
-                updated to describe how those services are used.
+                If you choose Allow, Pixora loads Google Analytics 4 to measure
+                page visits, referral sources, device information and interactions
+                such as scrolling. Google processes this data for usage reports.
+                We do not send your selected files to Analytics. You can read
+                more about <a className="underline" href="https://policies.google.com/technologies/partner-sites">how Google uses this data</a>.
               </p>
             </section>
 
@@ -122,10 +124,12 @@ function Privacy() {
               </h2>
 
               <p className="mt-4 leading-7 text-gray-600">
-                Pixora may use cookies or similar browser technologies
-                when they are necessary for website functionality,
-                analytics or future services. The specific technologies
-                used may change as the website develops.
+                Your browser stores your analytics choice locally when possible.
+                If allowed, Google Analytics uses cookies to distinguish visits.
+                Choose Decline to use Pixora without Analytics. You can change
+                your preference at any time using Analytics settings below the
+                footer on the live website. Declining stops future measurement
+                in this browser and removes the site's GA cookies.
               </p>
             </section>
 
