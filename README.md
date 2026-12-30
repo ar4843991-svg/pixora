@@ -1,16 +1,37 @@
-# React + Vite
+# Pixora – Free Online Image & PDF Tools
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Pixora is a collection of free online tools for compressing, resizing and converting images and managing PDF files directly in your browser.
 
-Currently, two official plugins are available:
+🌐 [Visit Pixora](https://pixora-inzb.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🖼️ Free Image Tools
 
-## React Compiler
+- [Image Compressor](https://pixora-inzb.vercel.app/tools/image-compressor)
+- [Image Resizer](https://pixora-inzb.vercel.app/tools/image-resizer)
+- [JPG to PNG Converter](https://pixora-inzb.vercel.app/tools/jpg-to-png)
+- [WebP Converter](https://pixora-inzb.vercel.app/tools/webp-converter)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📄 Free PDF Tools
 
-## Expanding the Oxlint configuration
+- [JPG to PDF Converter](https://pixora-inzb.vercel.app/tools/jpg-to-pdf)
+- [PDF to JPG Converter](https://pixora-inzb.vercel.app/tools/pdf-to-jpg)
+- [PDF to PNG Converter](https://pixora-inzb.vercel.app/tools/pdf-to-png)
+- [PDF Merger](https://pixora-inzb.vercel.app/tools/pdf-merger)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Why Choose Pixora?
+
+- Free to use
+- No registration required
+- Browser-based file processing
+- No software installation required
+- Mobile-friendly interface
+
+## Technology
+
+Built with React and Vite. Hosted on Vercel.
+
+## Useful Links
+
+- [Explore All Tools](https://pixora-inzb.vercel.app/tools)
+- [About Pixora](https://pixora-inzb.vercel.app/about)
+- [Privacy Policy](https://pixora-inzb.vercel.app/privacy)
