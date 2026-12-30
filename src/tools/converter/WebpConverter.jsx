@@ -260,7 +260,7 @@ function WebpConverter() {
   return (
     <>
       <ToolPageSEO
-        title="WebP Converter"
+        title="JPG and PNG to WebP Converter"
         description="Convert JPG and PNG images to WebP online for free with Pixora. Choose your preferred quality and download optimized WebP images directly in your browser."
       />
 

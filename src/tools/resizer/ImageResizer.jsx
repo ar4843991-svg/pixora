@@ -370,7 +370,7 @@ function ImageResizer() {
   return (
     <>
       <ToolPageSEO
-        title="Image Resizer"
+        title="Resize Images Online by Width and Height"
         description="Resize JPG, PNG and WebP images online for free with Pixora. Change image dimensions quickly, keep the aspect ratio and download resized images directly in your browser."
       />
 

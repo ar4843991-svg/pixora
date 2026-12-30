@@ -15,7 +15,7 @@ import SEO from '../components/SEO'
 function NotFound() {
   return (
     <>
-      <SEO
+      <SEO noindex
         title="Page Not Found | Pixora"
         description="The page you are looking for could not be found on Pixora. Explore Pixora's free online image and PDF tools."
       />
