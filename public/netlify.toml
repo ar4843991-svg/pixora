@@ -1,0 +1,7 @@
+[build]
+  publish = "dist"
+  # Update the site origin in Netlify's build workspace only.
+  command = """
+    sed -i 's|https://pixora-inzb[.]vercel[.]app|https://pixorawebtools.netlify.app|g' src/prerender.jsx src/components/SEO.jsx src/components/AnalyticsChoice.jsx public/robots.txt public/sitemap.xml &&
+    npm run build
+  """
