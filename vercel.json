@@ -5,15 +5,26 @@
   "trailingSlash": false,
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/",
+      "destination": "https://pixorawebtools.netlify.app/",
+      "permanent": true,
       "has": [
         {
           "type": "host",
           "value": "pixora-inzb.vercel.app"
         }
-      ],
+      ]
+    },
+    {
+      "source": "/:path*",
       "destination": "https://pixorawebtools.netlify.app/:path*",
-      "permanent": true
+      "permanent": true,
+      "has": [
+        {
+          "type": "host",
+          "value": "pixora-inzb.vercel.app"
+        }
+      ]
     }
   ]
 }
