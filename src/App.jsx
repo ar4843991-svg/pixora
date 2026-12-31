@@ -14,6 +14,7 @@ import Privacy from './pages/Privacy'
 import NotFound from './pages/NotFound'
 
 // Lazy-loaded tools
+const KBReducer = lazy(() => import('./tools/compressor/KBReducer'))
 const ImageCompressor = lazy(
   () => import('./tools/compressor/ImageCompressor')
 )
@@ -75,6 +76,7 @@ function App() {
               <Route path="/guides/:slug" element={<GuideArticle />} />
 
               {/* Image Tools */}
+              <Route path="/tools/image-kb-reducer" element={<KBReducer />} />
               <Route
                 path="/tools/image-compressor"
                 element={<ImageCompressor />}

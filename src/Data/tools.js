@@ -10,6 +10,13 @@ import {
 
 const tools = [
   {
+    title: 'Image KB Reducer',
+    slug: 'image-kb-reducer',
+    description: 'Choose a KB limit and download a JPG that fits.',
+    icon: FiMinimize2,
+    action: 'Reduce to KB',
+  },
+  {
     title: 'Image Compressor',
     slug: 'image-compressor',
     description: 'Reduce image file size while keeping good quality.',

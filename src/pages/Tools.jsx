@@ -17,6 +17,7 @@ import SEO from '../components/SEO'
 import tools from '../Data/tools'
 
 const iconMap = {
+  'image-kb-reducer': FiMinimize2,
   'image-compressor': FiMinimize2,
   'image-resizer': FiMaximize2,
   'jpg-to-png': FiRefreshCw,
@@ -28,8 +29,8 @@ const iconMap = {
 }
 
 function Tools() {
-  const imageTools = tools.slice(0, 4)
-  const pdfTools = tools.slice(4)
+  const imageTools = tools.slice(0, 5)
+  const pdfTools = tools.slice(5)
 
   const renderToolCard = (tool, index) => {
     const Icon = iconMap[tool.slug] || FiFileText

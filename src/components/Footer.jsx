@@ -11,6 +11,7 @@ import {
 
 function Footer() {
   const imageTools = [
+    { name: 'Image KB Reducer', path: '/tools/image-kb-reducer' },
     {
       name: 'Image Compressor',
       path: '/tools/image-compressor',
