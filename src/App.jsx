@@ -14,6 +14,7 @@ import Privacy from './pages/Privacy'
 import NotFound from './pages/NotFound'
 
 // Lazy-loaded tools
+const PassportPhoto = lazy(() => import('./tools/resizer/PassportPhoto'))
 const IdCardToPdf = lazy(() => import('./tools/pdf/IdCardToPdf'))
 const SignatureResizer = lazy(() => import('./tools/resizer/SignatureResizer'))
 const KBReducer = lazy(() => import('./tools/compressor/KBReducer'))
@@ -78,6 +79,7 @@ function App() {
               <Route path="/guides/:slug" element={<GuideArticle />} />
 
               {/* Image Tools */}
+              <Route path="/tools/passport-photo-maker" element={<PassportPhoto />} />
               <Route path="/tools/signature-resizer" element={<SignatureResizer />} />
               <Route path="/tools/image-kb-reducer" element={<KBReducer />} />
               <Route

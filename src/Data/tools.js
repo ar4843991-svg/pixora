@@ -1,5 +1,6 @@
 import {
   FiEdit3,
+  FiUser,
   FiCreditCard,
   FiMinimize2,
   FiMaximize2,
@@ -11,6 +12,13 @@ import {
 } from 'react-icons/fi'
 
 const tools = [
+  {
+    title: 'Passport Size Photo Maker',
+    slug: 'passport-photo-maker',
+    description: 'Crop a portrait to passport or custom photo dimensions, then download JPG or print an A4 sheet.',
+    icon: FiUser,
+    action: 'Make Passport Photo',
+  },
   {
     title: 'Signature Resizer',
     slug: 'signature-resizer',

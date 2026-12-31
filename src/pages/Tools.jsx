@@ -5,6 +5,7 @@ import {
   FiFileText,
   FiImage,
   FiEdit3,
+  FiUser,
   FiCreditCard,
   FiMinimize2,
   FiMaximize2,
@@ -19,6 +20,7 @@ import SEO from '../components/SEO'
 import tools from '../Data/tools'
 
 const iconMap = {
+  'passport-photo-maker': FiUser,
   'signature-resizer': FiEdit3,
   'image-kb-reducer': FiMinimize2,
   'image-compressor': FiMinimize2,
@@ -33,8 +35,8 @@ const iconMap = {
 }
 
 function Tools() {
-  const imageTools = tools.slice(0, 6)
-  const pdfTools = tools.slice(6)
+  const imageTools = tools.slice(0, 7)
+  const pdfTools = tools.slice(7)
 
   const renderToolCard = (tool, index) => {
     const Icon = iconMap[tool.slug] || FiFileText

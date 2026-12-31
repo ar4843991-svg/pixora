@@ -11,6 +11,7 @@ import {
 
 function Footer() {
   const imageTools = [
+    { name: "Passport Size Photo Maker", path: "/tools/passport-photo-maker" },
     { name: 'Signature Resizer', path: '/tools/signature-resizer' },
     { name: 'Image KB Reducer', path: '/tools/image-kb-reducer' },
     {
