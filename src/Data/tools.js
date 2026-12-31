@@ -1,4 +1,5 @@
 import {
+  FiEdit3,
   FiMinimize2,
   FiMaximize2,
   FiRefreshCw,
@@ -9,6 +10,13 @@ import {
 } from 'react-icons/fi'
 
 const tools = [
+  {
+    title: 'Signature Resizer',
+    slug: 'signature-resizer',
+    description: 'Fit a signature to exact pixels and a JPG size limit.',
+    icon: FiEdit3,
+    action: 'Resize Signature',
+  },
   {
     title: 'Image KB Reducer',
     slug: 'image-kb-reducer',
