@@ -66,6 +66,13 @@ const tools = [
   },
 
   {
+    title: 'PDF Compressor',
+    slug: 'pdf-compressor',
+    description: 'Reduce PDF size toward a KB limit and choose the quality of scanned pages.',
+    icon: FiMinimize2,
+    action: 'Compress PDF',
+  },
+  {
     title: 'ID Card to PDF',
     slug: 'id-card-to-pdf',
     description: 'Place the front and back of your CNIC or ID card on one A4 PDF page.',

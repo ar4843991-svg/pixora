@@ -14,6 +14,7 @@ import Privacy from './pages/Privacy'
 import NotFound from './pages/NotFound'
 
 // Lazy-loaded tools
+const PdfCompressor = lazy(() => import('./tools/pdf/PdfCompressor'))
 const PassportPhoto = lazy(() => import('./tools/resizer/PassportPhoto'))
 const IdCardToPdf = lazy(() => import('./tools/pdf/IdCardToPdf'))
 const SignatureResizer = lazy(() => import('./tools/resizer/SignatureResizer'))
@@ -103,6 +104,7 @@ function App() {
               />
 
               {/* PDF Tools */}
+              <Route path="/tools/pdf-compressor" element={<PdfCompressor />} />
               <Route path="/tools/id-card-to-pdf" element={<IdCardToPdf />} />
               <Route
                 path="/tools/jpg-to-pdf"

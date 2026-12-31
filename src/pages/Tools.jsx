@@ -27,6 +27,7 @@ const iconMap = {
   'image-resizer': FiMaximize2,
   'jpg-to-png': FiRefreshCw,
   'webp-converter': FiGlobe,
+  'pdf-compressor': FiMinimize2,
   'id-card-to-pdf': FiCreditCard,
   'jpg-to-pdf': FiFileText,
   'pdf-to-jpg': FiImage,
