@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 
 const id = 'G-MKD2PB4X2P'
 const key = 'pixora:analytics:v1'
-const production = 'https://pixora-inzb.vercel.app'
+const production = 'https://pixorawebtools.netlify.app'
 
 function enable() {
   if (document.getElementById('pixora-ga')) return

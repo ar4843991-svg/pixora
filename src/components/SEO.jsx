@@ -2,7 +2,7 @@ import { useLocation } from 'react-router-dom'
 
 function SEO({ title, description, noindex = false }) {
   const path = useLocation().pathname.replace(/\/+$/, '').toLowerCase() || '/'
-  const canonicalUrl = 'https://pixora-inzb.vercel.app' + path
+  const canonicalUrl = 'https://pixorawebtools.netlify.app' + path
   if (noindex) return <><title>{title}</title><meta name="robots" content="noindex" /></>
   const app = path.startsWith('/tools/')
   const structuredData = app ? {

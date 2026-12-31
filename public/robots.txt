@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pixora-inzb.vercel.app/sitemap.xml
+Sitemap: https://pixorawebtools.netlify.app/sitemap.xml

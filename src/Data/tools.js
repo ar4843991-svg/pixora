@@ -1,5 +1,6 @@
 import {
   FiEdit3,
+  FiCreditCard,
   FiMinimize2,
   FiMaximize2,
   FiRefreshCw,
@@ -56,6 +57,13 @@ const tools = [
     action: 'Convert to WebP',
   },
 
+  {
+    title: 'ID Card to PDF',
+    slug: 'id-card-to-pdf',
+    description: 'Place the front and back of your CNIC or ID card on one A4 PDF page.',
+    icon: FiCreditCard,
+    action: 'Create ID Card PDF',
+  },
   {
     title: 'JPG to PDF',
     slug: 'jpg-to-pdf',

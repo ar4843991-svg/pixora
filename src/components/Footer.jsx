@@ -32,6 +32,7 @@ function Footer() {
   ]
 
   const pdfTools = [
+    { name: "ID Card to PDF", path: "/tools/id-card-to-pdf" },
     {
       name: 'JPG to PDF',
       path: '/tools/jpg-to-pdf',

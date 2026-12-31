@@ -20,7 +20,7 @@ for (const path of [...paths, '/404']) {
   const title = head.match(/<title>(.*?)<\/title>/)?.[1]
   if (!title || titles.has(title) || !body.includes('<h1') || body.includes('Loading tool...') || body.includes('<!--$?--')) throw Error('Invalid render ' + path)
   titles.add(title)
-  if (path !== '/404' && !head.includes('href="https://pixora-inzb.vercel.app' + path + '"')) throw Error('Missing canonical ' + path)
+  if (path !== '/404' && !head.includes('href="https://pixorawebtools.netlify.app' + path + '"')) throw Error('Missing canonical ' + path)
   if (path !== '/404') {
     const description = head.match(/<meta name="description" content="([^"]+)"/)?.[1]
     if (!description || descriptions.has(description) ||
